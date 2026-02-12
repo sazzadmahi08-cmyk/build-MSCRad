@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>10‑Month Learning Dashboard</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <h1>🚀 My 10‑Month Journey</h1>
+  <button id="darkToggle">🌙 Dark Mode</button>
+</header>
+
+<section class="card">
+  <h2>📅 Editable Daily Schedule</h2>
+  <div id="schedule" contenteditable="true">
+    <p>🕘 1h – VA Learning</p>
+    <p>🕙 1h – Business Analysis</p>
+    <p>🕚 30m – Chinese</p>
+    <p>🕛 30m – Practice / Freelancing</p>
+  </div>
+  <button onclick="saveSchedule()">Save Schedule</button>
+</section>
+
+<section class="card">
+  <h2>✅ Daily Checklist</h2>
+  <label><input type="checkbox"> Studied VA</label><br>
+  <label><input type="checkbox"> Studied BA</label><br>
+  <label><input type="checkbox"> Practiced Chinese</label><br>
+  <label><input type="checkbox"> Sent Proposals</label>
+</section>
+
+<section class="card">
+  <h2>📊 Progress Tracker</h2>
+
+  <div class="progress-block">
+    Certificates
+    <input type="number" id="certInput" min="0" max="22">
+    <div class="bar"><div id="certBar"></div></div>
+  </div>
+
+  <div class="progress-block">
+    Income ($)
+    <input type="number" id="incomeInput" min="0" max="500">
+    <div class="bar"><div id="incomeBar"></div></div>
+  </div>
+
+  <button onclick="saveProgress()">Save Progress</button>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
